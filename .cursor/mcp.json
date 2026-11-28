@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "task-manager": {
+      "command": "node",
+      "args": ["C:/Users/ekumoke/projects/task-mcp/server.mjs"]
+    }
+  }
+}

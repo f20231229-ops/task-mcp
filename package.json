@@ -1,0 +1,21 @@
+{
+  "name": "task-mcp",
+  "version": "1.0.0",
+  "description": "MCP server exposing a Supabase task database to AI agents, with human-in-the-loop approval for all writes",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node check.mjs",
+    "approve": "node approve.mjs",
+    "test": "node test.mjs"
+  },
+  "keywords": ["mcp", "model-context-protocol", "supabase", "ai-agents", "human-in-the-loop"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@supabase/supabase-js": "2.119.2",
+    "zod": "4.6.7"
+  }
+}
